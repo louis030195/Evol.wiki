@@ -2,7 +2,7 @@
 
 * [Sparse](#sparse)
 
-* [Hard coded](#Hardcoded)
+* [Hard coded](#hardcoded)
 
 ***
 ***
