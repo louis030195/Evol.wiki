@@ -32,9 +32,11 @@ transform.Translate(new Vector3(0, 0, 0.1f) * Mathf.Clamp(vectorAction[0], 0f, 2
 Die : -10, 0.01 every actions (reward for staying alive)
 ### Agents and context
 10 herbivorous
+
 20 herbs
 ### Result
-Max convergence at ~100k steps, ~9.5 reward
+Max convergence at ~100k steps, ~9.5 reward max
+
 Agent is slow to reach herbs but succeed
 
 ***
@@ -59,9 +61,11 @@ transform.Translate(new Vector3(0, 0, 0.1f) * Mathf.Clamp(vectorAction[0], 0f, 2
 Hit herb 50, -0.01 every actions (reward for eating)
 ### Agents and context
 10 herbivorous
+
 20 herbs
 ### Result
-Max convergence at ~100k steps, ~47 reward
+Max convergence at ~100k steps, ~47 reward max
+
 Agent is fast to reach herbs
 
 
