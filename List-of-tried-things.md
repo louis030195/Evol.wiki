@@ -36,7 +36,7 @@ Agent is slow to reach herbs but succeed
 
 ***
 
-## Hard coded
+## Hardcoded
 ### Observations
 ```
 var rayDistance = 5f;
