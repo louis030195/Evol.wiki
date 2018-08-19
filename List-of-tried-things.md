@@ -1,6 +1,6 @@
 # Herbivorous agent
 
-* [Sparse](#Sparse)
+* [Sparse](#sparse)
 
 * [Hard coded](#Hardcoded)
 
