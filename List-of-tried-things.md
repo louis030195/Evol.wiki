@@ -13,10 +13,33 @@ AddVectorObs(gameObject.transform.rotation.x);
 transform.Rotate(new Vector3(0, Mathf.Clamp(vectorAction[1], -1f, 1f), 0), Time.fixedDeltaTime * 500);
 transform.Translate(new Vector3(0, 0, 0.1f) * Mathf.Clamp(vectorAction[0], 0f, 2f));
 ```
+## Rewards
+Sparse : Die : -10, 0.01 every actions (reward for staying alive)
+# Result
+Max convergence at ~100k steps, ~9.5 reward
+Agent is slow to reach herbs but succeed
+
+***
+
+## Observations
+```
+var rayDistance = 5f;
+float[] rayAngles = { 0f, 45f, 90f, 135f, 180f, 110f, 70f };
+var detectableObjects = new[] { "food" };
+AddVectorObs(rayPer.Perceive(rayDistance, rayAngles, detectableObjects, 0f, 0f));
+AddVectorObs(gameObject.transform.rotation.z);
+AddVectorObs(gameObject.transform.rotation.x);
+```
+## Actions
+```
+transform.Rotate(new Vector3(0, Mathf.Clamp(vectorAction[1], -1f, 1f), 0), Time.fixedDeltaTime * 500);
+transform.Translate(new Vector3(0, 0, 0.1f) * Mathf.Clamp(vectorAction[0], 0f, 2f));
+```
 
 ## Rewards
-1. Sparse : Die : -10, 0.01 every actions (reward for staying alive)
-2. Hard coded : Hit herb 50, -0.01 every actions (reward for eating)
-
+Hard coded : Hit herb 50, -0.01 every actions (reward for eating)
+# Result
+Max convergence at ~100k steps, ~47 reward
+Agent is fast to reach herbs
 
 
