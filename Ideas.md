@@ -9,6 +9,10 @@ Write any ideas
 
 
 # AI that build animals models
-Modifying meshes to make it move
+Action(s) = modify meshes
+Goal = move well
+
 OR 
-Modifying meshes + add joints and use them to make it move
+
+Action(s) = modify meshes + add joints and use them
+Goal = move well
