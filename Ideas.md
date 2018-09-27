@@ -23,3 +23,4 @@ Goal = move well
 
 # GOD AI
  - Make the goal of agents harder to reach by modifying environment in order to generalize the AI and avoid overfitting later on real environment
+ - Tweak the paramaters like life loss per actions, rewards etc. in order to improve the agents performances
