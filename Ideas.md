@@ -9,10 +9,17 @@ Write any ideas
 
 
 # AI that build animals models
-Action(s) = modify meshes
+Action(s) = modify meshes to make the agent move
+
 Goal = move well
 
 OR 
 
-Action(s) = modify meshes + add joints and use them
+Action(s) = modify meshes + add joints and use them to move
+
 Goal = move well
+
+***
+
+# GOD AI
+ - Make the goal of agents harder to reach by modifying environment in order to generalize the AI and avoid overfitting later on real environment
